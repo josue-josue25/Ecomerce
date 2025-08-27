@@ -1,0 +1,96 @@
+body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+#div1{
+    height: 300vh;
+    width: 100%;
+    background-color: #091F4B;
+}
+
+#div2{
+    height: 11vh;
+    width: 100%;
+    background-color: #204CA4;
+    position: fixed;
+    display: flex;
+}
+
+#div4{
+    border-radius: 6%;
+    height: 11vh;
+    width: 10%;
+}
+
+#div3{
+    height: 5vh;
+    width: 4%; 
+    background-color: #1F3666;
+    border-radius: 9%;
+    margin-top: 3vh;
+    margin-left: 8%;
+}
+
+#div4 img {
+    width: 80%;
+    margin-top: 1.2vh;
+}
+
+#div5{
+    width: 75%;
+    height:4vh ;
+    background-color: white;
+    border-radius: 7px;
+    margin-top: 3.5vh;
+}
+
+#div6 img{
+width: 100%;
+}
+
+#div7{
+width: 100%;
+height: 8vh;
+margin-top: 5vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#div8{
+    width: 70%;
+    height: 6vh;
+    background-color:#1F3666 ;
+    border-radius: 5vh;
+    justify-content: center;
+align-items: center;
+display: flex;
+}
+
+.div9{
+    width: 15%;
+    height:6vh ;
+    background-color: #204CA4;
+    margin-left: 2.5%;
+    margin-right: 2.5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.div9 :hover{
+    background-color:#ffBB20;
+}
+
+.div9 a{
+    text-decoration: none;
+}
+
+.p{
+color: white;
+font-size: 20px;
+margin-top: 0px;
+margin-bottom: 0px
+}
